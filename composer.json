@@ -24,10 +24,10 @@
         "endroid/qr-code": "^2.5",
         "overtrue/easy-sms": "^2.0",
         "nelexa/zip": "^3.3",
-        "yzncms/think-helper": "^3.1",
-        "yzncms/think-captcha": "^2.0",
-        "yzncms/framework": "^5.1",
-        "yzncms/think-addons": "^1.0"
+        "printzhucheng/yzncms-think-helper": "dev-main",
+        "printzhucheng/yzncms-think-captcha": "dev-main",
+        "printzhucheng/yzncms-framework": "dev-main",
+        "printzhucheng/yzncms-think-addons": "dev-main"
     },
     "autoload": {
         "psr-4": {
@@ -40,7 +40,29 @@
     "config": {
         "preferred-install": "dist",
         "allow-plugins": {
-            "yzncms/think-installer": true
+            "printzhucheng/yzncms-think-installer": true
         }
-    }
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/printzhucheng/yzncms-framework"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/printzhucheng/yzncms-think-addons"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/printzhucheng/yzncms-think-captcha"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/printzhucheng/yzncms-think-helper"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/printzhucheng/yzncms-think-installer"
+        }
+    ]
 }
